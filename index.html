@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" manifest="cache.appcache">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mansour Host - Wobkot</title>
+  <style>
+    html,body{min-height:100%;margin:0}
+    body{min-height:100vh;display:grid;place-items:center;box-sizing:border-box;padding:24px;background:#071322 url("assets/mansour-background.jpg") center/cover fixed no-repeat;color:#eef6ff;font:600 18px Arial,sans-serif;text-align:center}
+    main{width:min(90vw,680px);padding:28px 22px;border:1px solid rgba(130,190,255,.35);border-radius:18px;background:rgba(4,12,25,.72);box-shadow:0 12px 40px rgba(0,0,0,.35);backdrop-filter:blur(3px)}
+    p{margin:12px 0}#count{font-size:20px}#cache{font-size:14px;color:#b9d9ff}
+  </style>
+</head>
+<body>
+  <main>
+    <p>Starting GoldHEN automatically…</p>
+    <p id="count" aria-live="polite">Preparing…</p>
+    <p id="cache" aria-live="polite"></p>
+    <form id="pick" hidden>
+      <input type="radio" name="payload" value="goldhen" checked>
+      <input type="checkbox" id="auto" checked>
+    </form>
+  </main>
+  <script src="launch.js"></script>
+</body>
+</html>
