@@ -1,0 +1,43 @@
+CACHE MANIFEST
+# background-update-2026-12-17-final
+# GoldHEN offline cache
+# build: offline-1400-background-refresh-3
+
+CACHE:
+assets/mansour-background.jpg
+index.html
+exploit.html
+launch.js
+exploit.js
+afterglow.js
+core.js
+mem.js
+int64.js
+ps4_offsets.js
+out/goldhen.bin
+out/1200.bin
+out/1202.bin
+out/1250.bin
+out/1252.bin
+out/1300.bin
+out/1302.bin
+out/1304.bin
+out/1350.bin
+out/1352.bin
+out/1400.bin
+out/1402.bin
+
+# Wobkot PS4 engine and GoldHEN payload
+wobkot.html
+src/main.js
+src/misc.js
+src/userland.js
+src/kernel.js
+src/thread.js
+src/worker.js
+src/lapse.js
+src/ps4/impl.js
+src/ps4/afterglow.js
+src/ps4/payload.bin
+
+NETWORK:

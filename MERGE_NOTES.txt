@@ -1,0 +1,11 @@
+MANSOUR + WOBKOT MERGE
+
+The original Mansour landing page and launch/cache logic are retained.
+After the landing page starts, it opens wobkot.html, which loads the Wobkot PS4 source from src/.
+The supplied GoldHEN binary is copied to src/ps4/payload.bin.
+All Wobkot runtime files and payload.bin are listed in cache.appcache.
+
+Important: this is a static file integration only. It has not been executed on a PS4,
+and compatibility of the supplied GoldHEN binary with this Wobkot build/firmware is not verified.
+The Wobkot README lists PS4 firmware 9.00-14.02. Do not assume support outside that range.
+The old Mansour exploit files remain in the archive but are no longer the launch target.
